@@ -1,0 +1,7 @@
+streamlit
+torch
+numpy
+opencv-python-headless
+segmentation-models-pytorch
+matplotlib
+timm
